@@ -63,3 +63,6 @@ Additionally, make sure that the following extensions are enabled in your PHP:
 ## Administrator account
 
 The administrator email is `ataya.mahardikamulyadi@gmail.com`. Set a strong `AUTH_ADMIN_PASSWORD` value in your private `.env` file before signing in. There is no built-in administrator password.
+
+
+TESTING BUAT VIDEO

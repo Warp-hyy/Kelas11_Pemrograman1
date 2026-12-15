@@ -1,0 +1,326 @@
+CRITICAL - 2026-12-10 09:19:00 --> ErrorException: Constant expression contains invalid operations
+[Method: GET, Route: /]
+in APPPATH\Config\Database.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2026-12-10 09:21:25 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`mahasiswa` LIKE '%zzzz_tidak_ditemukan%' ESCAPE '!'
+OR  `id` `matkul` LIKE '...' at line 5
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE :nim: ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE :nama mahasiswa: ESCAPE \'!\'
+OR  `id` `matkul` LIKE :id matkul: ESCAPE \'!\'
+OR  `kelas` LIKE :kelas: ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Mahasiswa.php(30): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\siakad\\public\\index.php')
+CRITICAL - 2026-12-10 09:21:25 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`mahasiswa` LIKE '%zzzz_tidak_ditemukan%' ESCAPE '!'
+OR  `id` `matkul` LIKE '...' at line 5
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE :nim: ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE :nama mahasiswa: ESCAPE \'!\'
+OR  `id` `matkul` LIKE :id matkul: ESCAPE \'!\'
+OR  `kelas` LIKE :kelas: ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Mahasiswa.php(30): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\siakad\\public\\index.php')
+CRITICAL - 2026-12-10 09:21:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`mahasiswa` LIKE '%zzzz_tidak_ditemukan%' ESCAPE '!'
+OR  `id` `matkul` LIKE '...' at line 5
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE :nim: ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE :nama mahasiswa: ESCAPE \'!\'
+OR  `id` `matkul` LIKE :id matkul: ESCAPE \'!\'
+OR  `kelas` LIKE :kelas: ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Mahasiswa.php(30): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\siakad\\public\\index.php')
+CRITICAL - 2026-12-10 09:21:25 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`mahasiswa` LIKE '%zzzz_tidak_ditemukan%' ESCAPE '!'
+OR  `id` `matkul` LIKE '...' at line 5
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE :nim: ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE :nama mahasiswa: ESCAPE \'!\'
+OR  `id` `matkul` LIKE :id matkul: ESCAPE \'!\'
+OR  `kelas` LIKE :kelas: ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Mahasiswa.php(30): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\siakad\\public\\index.php')
+ERROR - 2026-12-10 09:21:52 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`mahasiswa` LIKE '%zzzz_tidak_ditemukan%' ESCAPE '!'
+OR  `id` `matkul` LIKE '...' at line 5
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE :nim: ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE :nama mahasiswa: ESCAPE \'!\'
+OR  `id` `matkul` LIKE :id matkul: ESCAPE \'!\'
+OR  `kelas` LIKE :kelas: ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Mahasiswa.php(30): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\siakad\\public\\index.php')
+CRITICAL - 2026-12-10 09:21:52 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`mahasiswa` LIKE '%zzzz_tidak_ditemukan%' ESCAPE '!'
+OR  `id` `matkul` LIKE '...' at line 5
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE :nim: ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE :nama mahasiswa: ESCAPE \'!\'
+OR  `id` `matkul` LIKE :id matkul: ESCAPE \'!\'
+OR  `kelas` LIKE :kelas: ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Mahasiswa.php(30): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\siakad\\public\\index.php')
+CRITICAL - 2026-12-10 09:21:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`mahasiswa` LIKE '%zzzz_tidak_ditemukan%' ESCAPE '!'
+OR  `id` `matkul` LIKE '...' at line 5
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE :nim: ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE :nama mahasiswa: ESCAPE \'!\'
+OR  `id` `matkul` LIKE :id matkul: ESCAPE \'!\'
+OR  `kelas` LIKE :kelas: ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Mahasiswa.php(30): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\siakad\\public\\index.php')
+CRITICAL - 2026-12-10 09:21:52 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`mahasiswa` LIKE '%zzzz_tidak_ditemukan%' ESCAPE '!'
+OR  `id` `matkul` LIKE '...' at line 5
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `id` `matkul` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+OR  `kelas` LIKE \'%zzzz_tidak_ditemukan%\' ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `mahasiswa`
+WHERE   (
+`nim` LIKE :nim: ESCAPE \'!\'
+OR  `nama` `mahasiswa` LIKE :nama mahasiswa: ESCAPE \'!\'
+OR  `id` `matkul` LIKE :id matkul: ESCAPE \'!\'
+OR  `kelas` LIKE :kelas: ESCAPE \'!\'
+ )
+ORDER BY `nim` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Mahasiswa.php(30): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\siakad\\public\\index.php')

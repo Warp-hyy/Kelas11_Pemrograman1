@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="3" assertions="3" errors="0" failures="0" skipped="0" time="0.061476">
+    <testsuite name="HealthTest" file="C:\xampp\htdocs\siakad\tests\unit\HealthTest.php" tests="2" assertions="2" errors="0" failures="0" skipped="0" time="0.059530">
+      <testcase name="testIsDefinedAppPath" file="C:\xampp\htdocs\siakad\tests\unit\HealthTest.php" line="12" class="HealthTest" classname="HealthTest" assertions="1" time="0.043851"/>
+      <testcase name="testBaseUrlHasBeenSet" file="C:\xampp\htdocs\siakad\tests\unit\HealthTest.php" line="17" class="HealthTest" classname="HealthTest" assertions="1" time="0.015679"/>
+    </testsuite>
+    <testsuite name="ExampleSessionTest" file="C:\xampp\htdocs\siakad\tests\session\ExampleSessionTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.001945">
+      <testcase name="testSessionSimple" file="C:\xampp\htdocs\siakad\tests\session\ExampleSessionTest.php" line="10" class="ExampleSessionTest" classname="ExampleSessionTest" assertions="1" time="0.001945"/>
+    </testsuite>
+  </testsuite>
+</testsuites>

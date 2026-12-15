@@ -1,0 +1,214 @@
+ERROR - 2026-12-10 09:01:12 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND B...' at line 4
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = \'7140016\'
+AND BINARY `nama_mahasiswa` = marshella ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND BINARY `keterangan` = mantap
+AND BINARY `id_matkul` = 00016018', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = \'7140016\'
+AND BINARY `nama_mahasiswa` = marshella ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND BINARY `keterangan` = mantap
+AND BINARY `id_matkul` = 00016018')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = \'7140016\'
+AND BINARY `nama_mahasiswa` = marshella ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND BINARY `keterangan` = mantap
+AND BINARY `id_matkul` = 00016018')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = :nim:
+AND BINARY `nama_mahasiswa` = :BINARY `nama_mahasiswa`:
+AND BINARY `kelas` = :BINARY `kelas`:
+AND BINARY `prodi` = :BINARY `prodi`:
+AND BINARY `keterangan` = :BINARY `keterangan`:
+AND BINARY `id_matkul` = :BINARY `id_matkul`:', [...], false)
+ 5 APPPATH\Models\MahasiswaRepository.php(69): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Controllers\Mahasiswa.php(94): App\Models\MahasiswaRepository->deleteExact([...])
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->delete()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 09:01:12 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND B...' at line 4
+[Method: POST, Route: mahasiswa/delete]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = :nim:
+AND BINARY `nama_mahasiswa` = :BINARY `nama_mahasiswa`:
+AND BINARY `kelas` = :BINARY `kelas`:
+AND BINARY `prodi` = :BINARY `prodi`:
+AND BINARY `keterangan` = :BINARY `keterangan`:
+AND BINARY `id_matkul` = :BINARY `id_matkul`:', [...], false)
+ 2 APPPATH\Models\MahasiswaRepository.php(69): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 3 APPPATH\Controllers\Mahasiswa.php(94): App\Models\MahasiswaRepository->deleteExact([...])
+ 4 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->delete()
+ 5 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 6 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 09:01:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND B...' at line 4
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = \'7140016\'
+AND BINARY `nama_mahasiswa` = marshella ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND BINARY `keterangan` = mantap
+AND BINARY `id_matkul` = 00016018')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = \'7140016\'
+AND BINARY `nama_mahasiswa` = marshella ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND BINARY `keterangan` = mantap
+AND BINARY `id_matkul` = 00016018')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = :nim:
+AND BINARY `nama_mahasiswa` = :BINARY `nama_mahasiswa`:
+AND BINARY `kelas` = :BINARY `kelas`:
+AND BINARY `prodi` = :BINARY `prodi`:
+AND BINARY `keterangan` = :BINARY `keterangan`:
+AND BINARY `id_matkul` = :BINARY `id_matkul`:', [...], false)
+ 4 APPPATH\Models\MahasiswaRepository.php(69): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 5 APPPATH\Controllers\Mahasiswa.php(94): App\Models\MahasiswaRepository->deleteExact([...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->delete()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 09:01:12 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND B...' at line 4
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = \'7140016\'
+AND BINARY `nama_mahasiswa` = marshella ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND BINARY `keterangan` = mantap
+AND BINARY `id_matkul` = 00016018', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = \'7140016\'
+AND BINARY `nama_mahasiswa` = marshella ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND BINARY `keterangan` = mantap
+AND BINARY `id_matkul` = 00016018')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = \'7140016\'
+AND BINARY `nama_mahasiswa` = marshella ofiana
+AND BINARY `kelas` = 1 A
+AND BINARY `prodi` = Teknik informatika
+AND BINARY `keterangan` = mantap
+AND BINARY `id_matkul` = 00016018')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `mahasiswa`
+WHERE `nim` = :nim:
+AND BINARY `nama_mahasiswa` = :BINARY `nama_mahasiswa`:
+AND BINARY `kelas` = :BINARY `kelas`:
+AND BINARY `prodi` = :BINARY `prodi`:
+AND BINARY `keterangan` = :BINARY `keterangan`:
+AND BINARY `id_matkul` = :BINARY `id_matkul`:', [...], false)
+ 5 APPPATH\Models\MahasiswaRepository.php(69): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Controllers\Mahasiswa.php(94): App\Models\MahasiswaRepository->deleteExact([...])
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->delete()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-10 10:10:59 --> Table 'siakad.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `users`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `users`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `users`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `users`', [], false)
+ 5 APPPATH\Models\UserRepository.php(16): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Controllers\Auth.php(19): App\Models\UserRepository->countAll()
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Auth->index()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 10:10:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'siakad.users' doesn't exist
+[Method: GET, Route: login]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `users`', [], false)
+ 2 APPPATH\Models\UserRepository.php(16): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 3 APPPATH\Controllers\Auth.php(19): App\Models\UserRepository->countAll()
+ 4 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Auth->index()
+ 5 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 6 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 10:10:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'siakad.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `users`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `users`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `users`', [], false)
+ 4 APPPATH\Models\UserRepository.php(16): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 5 APPPATH\Controllers\Auth.php(19): App\Models\UserRepository->countAll()
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Auth->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 10:10:59 --> [Caused by] mysqli_sql_exception: Table 'siakad.users' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT COUNT(*) AS `numrows`
+FROM `users`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows`
+FROM `users`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows`
+FROM `users`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `users`', [], false)
+ 5 APPPATH\Models\UserRepository.php(16): CodeIgniter\Database\BaseBuilder->countAllResults()
+ 6 APPPATH\Controllers\Auth.php(19): App\Models\UserRepository->countAll()
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Auth->index()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

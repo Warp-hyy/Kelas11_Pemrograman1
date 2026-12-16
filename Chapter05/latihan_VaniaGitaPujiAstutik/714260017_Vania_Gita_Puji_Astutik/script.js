@@ -81,6 +81,15 @@ detailButtons.forEach(function(button) {
         modalTitle.textContent = nama;
         modalDescription.textContent = deskripsi;
 
+        // FOTO: hanya muncul kalau tombol punya data-image
+        if (button.dataset.image) {
+            modalImage.src = button.dataset.image;
+            modalImage.alt = nama;
+            modalImage.style.display = "block";
+        } else {
+            modalImage.style.display = "none";
+        }
+
         mapButton.onclick = function() {
             const lokasi = encodeURIComponent(nama + ", Pacitan");
             window.open(

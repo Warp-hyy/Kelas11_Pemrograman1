@@ -1,0 +1,5 @@
+/.env
+/vendor/
+/writable/
+/build/
+/.phpunit.result.cache

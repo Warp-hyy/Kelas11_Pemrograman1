@@ -2,10 +2,15 @@
 
 namespace App\Controllers;
 
+use App\Models\BahasaModel;
+
 class Home extends BaseController
 {
-    public function index(): string
+    public function index()
     {
-        return view('welcome_message');
+        $model = new BahasaModel();
+        $data['bahasa'] = $model->orderBy('urutan', 'ASC')->findAll();
+
+        return view('bahasa_view', $data);
     }
 }

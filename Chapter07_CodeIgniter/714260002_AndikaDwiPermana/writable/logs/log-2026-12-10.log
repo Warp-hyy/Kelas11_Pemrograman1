@@ -1,0 +1,64 @@
+CRITICAL - 2026-12-10 09:26:50 --> ErrorException: Undefined variable $pageTitle
+[Method: GET, Route: login]
+in APPPATH\Views\auth\layout.php on line 6.
+ 1 APPPATH\Views\auth\layout.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pageTitle', 'C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\app\\Views\\auth\\layout.php', 6)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\app\\Views\\auth\\layout.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('auth/layout', [], true)
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+ 6 APPPATH\Controllers\Auth.php(80): view('auth/login', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\public\\index.php')
+CRITICAL - 2026-12-10 09:28:09 --> ErrorException: Undefined variable $pageTitle
+[Method: GET, Route: register]
+in APPPATH\Views\auth\layout.php on line 6.
+ 1 APPPATH\Views\auth\layout.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pageTitle', 'C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\app\\Views\\auth\\layout.php', 6)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\app\\Views\\auth\\layout.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('auth/layout', [], true)
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/register', [], true)
+ 6 APPPATH\Controllers\Auth.php(22): view('auth/register', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Auth->register()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\public\\index.php')
+CRITICAL - 2026-12-10 09:28:09 --> ErrorException: Undefined variable $pageTitle
+[Method: GET, Route: login]
+in APPPATH\Views\auth\layout.php on line 6.
+ 1 APPPATH\Views\auth\layout.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pageTitle', 'C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\app\\Views\\auth\\layout.php', 6)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\app\\Views\\auth\\layout.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('auth/layout', [], true)
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+ 6 APPPATH\Controllers\Auth.php(80): view('auth/login', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\public\\index.php')
+CRITICAL - 2026-12-10 09:28:09 --> ErrorException: Undefined variable $pageTitle
+[Method: GET, Route: login]
+in APPPATH\Views\auth\layout.php on line 6.
+ 1 APPPATH\Views\auth\layout.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pageTitle', 'C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\app\\Views\\auth\\layout.php', 6)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\app\\Views\\auth\\layout.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(254): CodeIgniter\View\View->render('auth/layout', [], true)
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('auth/login', [], true)
+ 6 APPPATH\Controllers\Auth.php(80): view('auth/login', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-d88bbbd\\public\\index.php')

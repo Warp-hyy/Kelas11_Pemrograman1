@@ -1,0 +1,55 @@
+:root {
+    --ink: #1c2822;
+    --muted: #78827c;
+    --green: #2a7155;
+    --green-deep: #173c32;
+    --paper: #f5f3ed;
+    --line: #e5e5dd;
+}
+
+* { box-sizing: border-box; }
+body { min-height: 100vh; display: flex; flex-direction: column; margin: 0; background: var(--paper); color: var(--ink); font-family: "Segoe UI", Arial, sans-serif; }
+a { color: inherit; }
+.auth-header { display: flex; height: 76px; align-items: center; justify-content: space-between; padding: 0 max(6vw, calc((100% - 1120px) / 2)); background: #fbfaf6; }
+.auth-brand { display: inline-flex; align-items: center; gap: 9px; color: var(--green-deep); font-size: 21px; font-weight: 750; letter-spacing: -1px; text-decoration: none; }
+.brand-mark { display: grid; width: 31px; height: 31px; place-items: center; border-radius: 9px; background: #e5eee4; color: var(--green); font-family: Georgia, serif; font-size: 17px; }
+.back-link { color: #647168; font-size: 12px; text-decoration: none; }
+.back-link span { padding-left: 5px; color: var(--green); }
+.auth-main { display: grid; flex: 1; place-items: center; padding: 48px 20px; }
+.auth-card { width: min(100%, 440px); padding: 39px 40px 32px; border: 1px solid var(--line); border-radius: 8px; background: #fbfaf6; box-shadow: 0 16px 45px rgba(29, 55, 39, .06); }
+.auth-eyebrow { margin: 0 0 12px; color: var(--green); font-size: 10px; font-weight: 700; letter-spacing: 1.6px; }
+.auth-card h1, .forbidden h1 { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 32px; font-weight: 650; letter-spacing: -1.5px; }
+.auth-intro { margin: 10px 0 25px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+.auth-form { display: grid; gap: 17px; }
+.auth-form label { display: grid; gap: 7px; color: #3f4b43; font-size: 12px; font-weight: 650; }
+.auth-form input { width: 100%; height: 43px; padding: 0 12px; border: 1px solid #dfe4dc; border-radius: 4px; background: white; color: var(--ink); font: inherit; font-size: 13px; }
+.auth-form input:focus { outline: 3px solid #dcece1; border-color: var(--green); }
+.auth-form label small { color: var(--muted); font-size: 11px; font-weight: 400; }
+.auth-button { display: inline-flex; min-height: 45px; align-items: center; justify-content: center; gap: 18px; padding: 0 18px; border: 0; border-radius: 4px; background: var(--green-deep); color: white; cursor: pointer; font: inherit; font-size: 12px; font-weight: 650; text-decoration: none; }
+.auth-button:hover { background: #245c49; }
+.auth-button span { font-size: 16px; }
+.auth-form .auth-button { margin-top: 5px; }
+.auth-switch { margin: 23px 0 0; color: var(--muted); font-size: 12px; text-align: center; }
+.auth-switch a { color: var(--green); font-weight: 700; text-decoration: none; }
+.form-alert, .form-success { margin-bottom: 18px; padding: 12px 14px; border: 1px solid #efc9c4; border-radius: 4px; background: #fff4f2; color: #8d342b; font-size: 12px; line-height: 1.55; }
+.form-success { border-color: #c9e2d0; background: #f0f8f1; color: #245d3c; }
+.form-alert ul { margin: 0; padding-left: 18px; }
+.account-details { display: grid; gap: 6px; margin: 24px 0; padding: 15px; border: 1px solid var(--line); background: white; }
+.account-details span { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 1px; }
+.account-details strong { font-size: 13px; font-weight: 600; }
+.account-card form { margin: 15px 0 0; text-align: center; }
+.admin-link { width: 100%; }
+.text-button { padding: 9px; border: 0; background: none; color: var(--muted); cursor: pointer; font: inherit; font-size: 12px; }
+.text-button:hover { color: var(--green); }
+.auth-footer { padding: 18px; color: #8a928a; font-size: 10px; text-align: center; }
+.forbidden { width: min(100% - 40px, 480px); margin: auto; padding: 42px; border: 1px solid var(--line); background: #fbfaf6; }
+.forbidden h1 { font-size: 28px; }
+.forbidden > p:not(.auth-eyebrow) { margin: 12px 0 23px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+
+@media (max-width: 520px) {
+    .auth-header { height: 66px; padding: 0 18px; }
+    .back-link { font-size: 11px; }
+    .auth-main { padding: 28px 15px; }
+    .auth-card { padding: 31px 23px 25px; }
+    .auth-card h1 { font-size: 29px; }
+}

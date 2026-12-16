@@ -69,6 +69,7 @@ p {
 }
 
 .navbar {
+  position: relative;
   height: 70px;
   display: flex;
   align-items: center;
@@ -672,7 +673,7 @@ h2 em {
   color: #fff;
 }
 
-/* ===== Notifikasi ===== */
+/* ===== Notifikasi & Dialog ===== */
 .toast {
   position: fixed;
   left: 20px;
@@ -689,6 +690,74 @@ h2 em {
 
 .toast.visible {
   opacity: 1;
+}
+
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(41, 40, 31, 0.5);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.dialog-backdrop.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ===== Layar kecil (HP) ===== */
+@media (max-width: 680px) {
+  .nav-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    padding: 0 8px;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    cursor: pointer;
+    position: relative;
+    z-index: 11;
+  }
+
+  .nav-toggle span {
+    display: block;
+    width: 100%;
+    height: 1.5px;
+    background: var(--ink);
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 8px 24px 16px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    display: none;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links .nav-link {
+    width: 100%;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+  }
+
+  .nav-links .nav-order {
+    margin-top: 12px;
+  }
 }
 
 /* ===== Layar tablet ke atas ===== */

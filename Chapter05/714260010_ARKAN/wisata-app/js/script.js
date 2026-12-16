@@ -70,6 +70,24 @@ const dataDestinasi = [
     deskripsi: "Budaya unik, rumah adat tongkonan, dan lanskap pegunungan yang sejuk.",
     harga: 1500000,
     durasi: "3 Hari 2 Malam"
+  },
+  {
+    id: 7,
+    nama: "Bali Selatan & Nusa Penida",
+    lokasi: "Bali",
+    gambar: "img/bali.png",
+    deskripsi: "Menjelajahi pantai Bali Selatan dan menikmati panorama tebing serta laut Nusa Penida.",
+    harga: 1750000,
+    durasi: "4 Hari 3 Malam"
+  },
+  {
+    id: 8,
+    nama: "Bromo & Wisata Malang",
+    lokasi: "Jawa Timur",
+    gambar: "img/bromo.png",
+    deskripsi: "Menikmati matahari terbit di Bromo dan mengunjungi destinasi alam pilihan di Malang.",
+    harga: 1350000,
+    durasi: "3 Hari 2 Malam"
   }
 ];
 
@@ -84,6 +102,17 @@ const KUNCI_PENYIMPANAN = "daftarPesanan";
    contoh : 1200000  ->  "Rp 1.200.000"                */
 function formatRupiah(angka) {
   return "Rp " + angka.toLocaleString("id-ID");
+}
+
+function tampilkanPemberitahuan(judul, pesan, jenis) {
+  const dialog = document.getElementById("notifikasi");
+  const ikon = document.getElementById("notifikasi-ikon");
+
+  document.getElementById("notifikasi-judul").textContent = judul;
+  document.getElementById("notifikasi-pesan").textContent = pesan;
+  ikon.textContent = jenis === "error" ? "!" : "✓";
+  ikon.classList.toggle("sweetalert-ikon--error", jenis === "error");
+  dialog.showModal();
 }
 
 /* tampilkanKatalog : membuat kartu destinasi satu per
@@ -175,7 +204,11 @@ function simpanPesanan(event) {
 
   /* --- Validasi sederhana --- */
   if (nama === "" || idPaket === 0 || tanggal === "" || jumlah < 1) {
-    alert("Mohon lengkapi semua data terlebih dahulu!");
+    tampilkanPemberitahuan(
+      "Data belum lengkap",
+      "Mohon lengkapi semua data terlebih dahulu.",
+      "error"
+    );
     return;
   }
 
@@ -205,7 +238,11 @@ function simpanPesanan(event) {
   tampilkanRiwayat();
   document.getElementById("form-pesanan").reset();
   document.getElementById("total-harga").textContent = "Rp 0";
-  alert(`Terima kasih ${nama}! Pesanan ${paket.nama} berhasil disimpan.`);
+  tampilkanPemberitahuan(
+    "Pesanan berhasil!",
+    `Terima kasih ${nama}! Pesanan ${paket.nama} berhasil disimpan.`,
+    "success"
+  );
 }
 
 /* =====================================================
@@ -275,6 +312,9 @@ document.addEventListener("DOMContentLoaded", function () {
   tampilkanKatalog();      /* render kartu destinasi  */
   isiDropdownPaket();      /* isi dropdown form       */
   tampilkanRiwayat();      /* render riwayat pesanan  */
+  document.getElementById("tutup-notifikasi").addEventListener("click", function () {
+    document.getElementById("notifikasi").close();
+  });
 
   /* Pasang "pendengar" event pada form dan input */
   document.getElementById("form-pesanan").addEventListener("submit", simpanPesanan);

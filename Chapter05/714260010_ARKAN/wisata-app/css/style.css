@@ -176,7 +176,7 @@ body {
 /* ---------- 7. KATALOG WISATA (GRID KARTU) ---------- */
 .grid-katalog {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px;
 }
 
@@ -369,6 +369,63 @@ body {
   padding: 32px;
 }
 
+/* ---------- NOTIFIKASI SWEETALERT ---------- */
+.sweetalert {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(420px, calc(100vw - 32px));
+  padding: 32px;
+  border: 0;
+  border-radius: 20px;
+  color: var(--teks-gelap);
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.25);
+}
+
+.sweetalert::backdrop {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.sweetalert-ikon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  border: 4px solid #10b981;
+  border-radius: 50%;
+  color: #10b981;
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.sweetalert-ikon--error {
+  border-color: var(--merah);
+  color: var(--merah);
+}
+
+.sweetalert h2 {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+.sweetalert p {
+  margin-bottom: 24px;
+  color: var(--abu);
+}
+
+.sweetalert .tombol {
+  min-width: 100px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  cursor: pointer;
+}
+
 /* ---------- 10. FOOTER ---------- */
 .footer {
   background-color: #0c4a6e;
@@ -384,6 +441,7 @@ body {
 
 /* ---------- 11. TAMPILAN HP (RESPONSIF) ---------- */
 @media (max-width: 640px) {
+  .grid-katalog { grid-template-columns: 1fr; }
   .menu { gap: 16px; }
   .menu a { font-size: 13px; }
   .hero h1 { font-size: 32px; }

@@ -1,0 +1,600 @@
+ERROR - 2026-12-14 11:09:31 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(113): CodeIgniter\Model->update(714260005, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:09:31 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+[Method: POST, Route: mahasiswa/update/714260005]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 2 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Mahasiswa.php(113): CodeIgniter\Model->update(714260005, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:09:31 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 4 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Mahasiswa.php(113): CodeIgniter\Model->update(714260005, [...])
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:09:31 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(113): CodeIgniter\Model->update(714260005, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-14 11:09:38 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(113): CodeIgniter\Model->update(714260005, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:09:38 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+[Method: POST, Route: mahasiswa/update/714260005]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 2 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Mahasiswa.php(113): CodeIgniter\Model->update(714260005, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:09:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 4 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Mahasiswa.php(113): CodeIgniter\Model->update(714260005, [...])
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:09:38 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(113): CodeIgniter\Model->update(714260005, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-14 11:12:53 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260005, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:12:53 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+[Method: POST, Route: mahasiswa/update/714260005]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 2 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260005, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:12:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 4 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260005, [...])
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:12:53 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1a\', `prodi` = \'d4 teknik informatika\', `keterangan` = \'aktif\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260005)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260005, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260005)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-14 11:13:49 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul`) VALUES ('714260002', 'Saprol', '1a', 'D4 Teknik Informatika', 'Akti...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (\'714260002\', \'Saprol\', \'1a\', \'D4 Teknik Informatika\', \'Aktif\', \'MK0001\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (\'714260002\', \'Saprol\', \'1a\', \'D4 Teknik Informatika\', \'Aktif\', \'MK0001\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (\'714260002\', \'Saprol\', \'1a\', \'D4 Teknik Informatika\', \'Aktif\', \'MK0001\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2363): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (:nim:, :nama_mahasiswa:, :kelas:, :prodi:, :keterangan:, :id matkul:)', [...], false)
+ 5 SYSTEMPATH\Model.php(358): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(671): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Mahasiswa.php(72): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->store()
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:13:49 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul`) VALUES ('714260002', 'Saprol', '1a', 'D4 Teknik Informatika', 'Akti...' at line 1
+[Method: POST, Route: mahasiswa/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2363): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (:nim:, :nama_mahasiswa:, :kelas:, :prodi:, :keterangan:, :id matkul:)', [...], false)
+ 2 SYSTEMPATH\Model.php(358): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(671): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Mahasiswa.php(72): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->store()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:13:49 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul`) VALUES ('714260002', 'Saprol', '1a', 'D4 Teknik Informatika', 'Akti...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (\'714260002\', \'Saprol\', \'1a\', \'D4 Teknik Informatika\', \'Aktif\', \'MK0001\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (\'714260002\', \'Saprol\', \'1a\', \'D4 Teknik Informatika\', \'Aktif\', \'MK0001\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2363): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (:nim:, :nama_mahasiswa:, :kelas:, :prodi:, :keterangan:, :id matkul:)', [...], false)
+ 4 SYSTEMPATH\Model.php(358): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(671): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Mahasiswa.php(72): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->store()
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:13:49 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul`) VALUES ('714260002', 'Saprol', '1a', 'D4 Teknik Informatika', 'Akti...' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (\'714260002\', \'Saprol\', \'1a\', \'D4 Teknik Informatika\', \'Aktif\', \'MK0001\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (\'714260002\', \'Saprol\', \'1a\', \'D4 Teknik Informatika\', \'Aktif\', \'MK0001\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (\'714260002\', \'Saprol\', \'1a\', \'D4 Teknik Informatika\', \'Aktif\', \'MK0001\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2363): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb_mahasiswa` (`nim`, `nama_mahasiswa`, `kelas`, `prodi`, `keterangan`, `id` `matkul`) VALUES (:nim:, :nama_mahasiswa:, :kelas:, :prodi:, :keterangan:, :id matkul:)', [...], false)
+ 5 SYSTEMPATH\Model.php(358): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(671): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Mahasiswa.php(72): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->store()
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-14 11:14:41 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260004, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:14:41 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+[Method: POST, Route: mahasiswa/update/714260004]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 2 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260004, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:14:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 4 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260004, [...])
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:14:41 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260004, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-14 11:14:51 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260004, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:14:51 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+[Method: POST, Route: mahasiswa/update/714260004]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 2 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260004, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:14:51 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 4 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260004, [...])
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:14:51 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = \'Ahmad\', `kelas` = \'1A\', `prodi` = \'D4 Teknik Informatika\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(126): CodeIgniter\Model->update(714260004, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-14 11:17:16 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nim` = :nim:, `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(128): CodeIgniter\Model->update(714260004, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:17:16 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+[Method: POST, Route: mahasiswa/update/714260004]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nim` = :nim:, `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 2 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Mahasiswa.php(128): CodeIgniter\Model->update(714260004, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:17:16 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nim` = :nim:, `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 4 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Mahasiswa.php(128): CodeIgniter\Model->update(714260004, [...])
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:17:16 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nim` = :nim:, `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(128): CodeIgniter\Model->update(714260004, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-14 11:17:21 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nim` = :nim:, `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(128): CodeIgniter\Model->update(714260004, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:17:21 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+[Method: POST, Route: mahasiswa/update/714260004]
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nim` = :nim:, `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 2 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Mahasiswa.php(128): CodeIgniter\Model->update(714260004, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:17:21 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 345.
+ 1 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nim` = :nim:, `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 4 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Mahasiswa.php(128): CodeIgniter\Model->update(714260004, [...])
+ 8 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+ 9 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+10 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-14 11:17:21 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '`matkul` = 'MK001'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tb_mahasiswa` SET `nim` = \'714260004\', `nama_mahasiswa` = \'Ahmad\', `kelas` = \'bebas\', `prodi` = \'bebas\', `keterangan` = \'bebas\', `id` `matkul` = \'MK001\'
+WHERE `tb_mahasiswa`.`nim` IN (714260004)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2541): CodeIgniter\Database\BaseConnection->query('UPDATE `tb_mahasiswa` SET `nim` = :nim:, `nama_mahasiswa` = :nama_mahasiswa:, `kelas` = :kelas:, `prodi` = :prodi:, `keterangan` = :keterangan:, `id` `matkul` = :id matkul:
+WHERE `tb_mahasiswa`.`nim` IN :tb_mahasiswa.nim:', [...], false)
+ 5 SYSTEMPATH\Model.php(409): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(728): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Mahasiswa.php(128): CodeIgniter\Model->update(714260004, [...])
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->update(714260004)
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

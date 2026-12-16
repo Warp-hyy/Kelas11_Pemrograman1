@@ -1,0 +1,183 @@
+CRITICAL - 2026-12-10 09:56:24 --> Error: Class "Locale" not found
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\CodeIgniter.php on line 187.
+ 1 SYSTEMPATH\Boot.php(421): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH\Boot.php(72): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 09:56:24 --> ErrorException: Uncaught Error: Class "Locale" not found in C:\xampp\htdocs\siakad\system\I18n\TimeTrait.php:75
+Stack trace:
+#0 C:\xampp\htdocs\siakad\system\I18n\TimeTrait.php(116): CodeIgniter\I18n\Time->__construct(NULL, NULL, NULL)
+#1 C:\xampp\htdocs\siakad\system\HTTP\ResponseTrait.php(394): CodeIgniter\I18n\Time::now()
+#2 C:\xampp\htdocs\siakad\system\HTTP\ResponseTrait.php(372): CodeIgniter\HTTP\Response->sendHeaders()
+#3 C:\xampp\htdocs\siakad\system\Debug\ExceptionHandler.php(93): CodeIgniter\HTTP\Response->send()
+#4 C:\xampp\htdocs\siakad\system\Debug\Exceptions.php(150): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#5 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#6 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 C:\xampp\htdocs\siakad\system\Boot.php(421): CodeIgniter\CodeIgniter->initialize()
+#1 C:\xampp\htdocs\siakad\system\Boot.php(72): CodeIgniter\Boot::initializeCodeIgniter()
+#2 C:\xampp\htdocs\siakad\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#3 {main}
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\I18n\TimeTrait.php on line 75.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-10 09:56:47 --> Error: Class "Locale" not found
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\CodeIgniter.php on line 187.
+ 1 SYSTEMPATH\Boot.php(421): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH\Boot.php(72): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 09:56:47 --> ErrorException: Uncaught Error: Class "Locale" not found in C:\xampp\htdocs\siakad\system\I18n\TimeTrait.php:75
+Stack trace:
+#0 C:\xampp\htdocs\siakad\system\I18n\TimeTrait.php(116): CodeIgniter\I18n\Time->__construct(NULL, NULL, NULL)
+#1 C:\xampp\htdocs\siakad\system\HTTP\ResponseTrait.php(394): CodeIgniter\I18n\Time::now()
+#2 C:\xampp\htdocs\siakad\system\HTTP\ResponseTrait.php(372): CodeIgniter\HTTP\Response->sendHeaders()
+#3 C:\xampp\htdocs\siakad\system\Debug\ExceptionHandler.php(93): CodeIgniter\HTTP\Response->send()
+#4 C:\xampp\htdocs\siakad\system\Debug\Exceptions.php(150): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#5 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#6 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 C:\xampp\htdocs\siakad\system\Boot.php(421): CodeIgniter\CodeIgniter->initialize()
+#1 C:\xampp\htdocs\siakad\system\Boot.php(72): CodeIgniter\Boot::initializeCodeIgniter()
+#2 C:\xampp\htdocs\siakad\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#3 {main}
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\I18n\TimeTrait.php on line 75.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-10 10:05:56 --> Error: Class "Locale" not found
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\CodeIgniter.php on line 187.
+ 1 SYSTEMPATH\Boot.php(421): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH\Boot.php(72): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 10:05:56 --> ErrorException: Uncaught Error: Class "Locale" not found in C:\xampp\htdocs\siakad\system\I18n\TimeTrait.php:75
+Stack trace:
+#0 C:\xampp\htdocs\siakad\system\I18n\TimeTrait.php(116): CodeIgniter\I18n\Time->__construct(NULL, NULL, NULL)
+#1 C:\xampp\htdocs\siakad\system\HTTP\ResponseTrait.php(394): CodeIgniter\I18n\Time::now()
+#2 C:\xampp\htdocs\siakad\system\HTTP\ResponseTrait.php(372): CodeIgniter\HTTP\Response->sendHeaders()
+#3 C:\xampp\htdocs\siakad\system\Debug\ExceptionHandler.php(93): CodeIgniter\HTTP\Response->send()
+#4 C:\xampp\htdocs\siakad\system\Debug\Exceptions.php(150): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#5 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#6 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 C:\xampp\htdocs\siakad\system\Boot.php(421): CodeIgniter\CodeIgniter->initialize()
+#1 C:\xampp\htdocs\siakad\system\Boot.php(72): CodeIgniter\Boot::initializeCodeIgniter()
+#2 C:\xampp\htdocs\siakad\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#3 {main}
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\I18n\TimeTrait.php on line 75.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2026-12-10 14:35:40 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\siakad\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\siakad\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'siakad', 3306, '', 0)
+#1 C:\xampp\htdocs\siakad\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\siakad\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\siakad\system\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\siakad\system\Model.php(526): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\siakad\system\BaseModel.php(1342): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\siakad\app\Controllers\Mahasiswa.php(32): CodeIgniter\BaseModel->paginate(10)
+#7 C:\xampp\htdocs\siakad\system\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+#8 C:\xampp\htdocs\siakad\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+#9 C:\xampp\htdocs\siakad\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\siakad\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\siakad\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\siakad\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\siakad\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\xampp\htdocs\siakad\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\siakad\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\siakad\system\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#3 C:\xampp\htdocs\siakad\system\Model.php(526): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#4 C:\xampp\htdocs\siakad\system\BaseModel.php(1342): CodeIgniter\Model->countAllResults(false)
+#5 C:\xampp\htdocs\siakad\app\Controllers\Mahasiswa.php(32): CodeIgniter\BaseModel->paginate(10)
+#6 C:\xampp\htdocs\siakad\system\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+#7 C:\xampp\htdocs\siakad\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+#8 C:\xampp\htdocs\siakad\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\siakad\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\siakad\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\siakad\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-12-10 14:35:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `tb_mahasiswa`', [], false)
+ 3 SYSTEMPATH\Model.php(526): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 4 SYSTEMPATH\BaseModel.php(1342): CodeIgniter\Model->countAllResults(false)
+ 5 APPPATH\Controllers\Mahasiswa.php(32): CodeIgniter\BaseModel->paginate(10)
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-10 14:36:14 --> TypeError: App\Controllers\Home::index(): Return value must be of type string, CodeIgniter\HTTP\RedirectResponse returned
+[Method: GET, Route: /]
+in APPPATH\Controllers\Home.php on line 9.
+ 1 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->index()
+ 2 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-10 14:36:49 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\siakad\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\siakad\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'siakad', 3306, '', 0)
+#1 C:\xampp\htdocs\siakad\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\siakad\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\siakad\system\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\siakad\system\Model.php(526): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\siakad\system\BaseModel.php(1342): CodeIgniter\Model->countAllResults(false)
+#6 C:\xampp\htdocs\siakad\app\Controllers\Mahasiswa.php(32): CodeIgniter\BaseModel->paginate(10)
+#7 C:\xampp\htdocs\siakad\system\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+#8 C:\xampp\htdocs\siakad\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+#9 C:\xampp\htdocs\siakad\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\siakad\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\siakad\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\siakad\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\siakad\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\xampp\htdocs\siakad\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\siakad\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\siakad\system\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#3 C:\xampp\htdocs\siakad\system\Model.php(526): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#4 C:\xampp\htdocs\siakad\system\BaseModel.php(1342): CodeIgniter\Model->countAllResults(false)
+#5 C:\xampp\htdocs\siakad\app\Controllers\Mahasiswa.php(32): CodeIgniter\BaseModel->paginate(10)
+#6 C:\xampp\htdocs\siakad\system\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+#7 C:\xampp\htdocs\siakad\system\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+#8 C:\xampp\htdocs\siakad\system\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\siakad\system\Boot.php(434): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\siakad\system\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\siakad\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-12-10 14:36:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Database\BaseConnection.php on line 600.
+ 1 SYSTEMPATH\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1745): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `tb_mahasiswa`', [], false)
+ 3 SYSTEMPATH\Model.php(526): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 4 SYSTEMPATH\BaseModel.php(1342): CodeIgniter\Model->countAllResults(false)
+ 5 APPPATH\Controllers\Mahasiswa.php(32): CodeIgniter\BaseModel->paginate(10)
+ 6 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Mahasiswa->index()
+ 7 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

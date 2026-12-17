@@ -11,9 +11,9 @@ class Auth extends Controller
     public function login()
     {
         // Jika sudah login, redirect ke dashboard
-        if (session()->get('logged_in')) {
-            return redirect()->to('/dashboard');
-        }
+        // if (session()->get('logged_in')) {
+        //     return redirect()->to('/dashboard');
+        // }
         
         return view('auth/login');
     }
@@ -56,6 +56,8 @@ class Auth extends Controller
         ];
 
         session()->set($sessionData);
+        log_message('error', 'Auth session set: ' . print_r($sessionData, true));
+        log_message('error', 'Auth session ID: ' . session()->session_id);
 
         return redirect()->to('/dashboard')
                         ->with('success', 'Selamat datang, ' . $user['full_name'] . '!');
